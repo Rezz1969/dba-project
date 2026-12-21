@@ -25,10 +25,10 @@ The report is saved in reports/demo-errors.txt
 
 ## L1_Övningsuppgift
 
-- cat logs/database.log (visar hela filen databas.log)
+	- cat logs/database.log (visar hela filen databas.log)
 
-- bash scripts/analyze-log.sh (startar skriptet analyze-log.sh)
+	- bash scripts/analyze-log.sh (startar skriptet analyze-log.sh)
 
-- cat reports/errors.txt (visar rader som innehåller ERRORS i mappen reports)
+	- cat reports/errors.txt (visar rader som innehåller ERROR i mappen reports)
 
-- wc -l reports/errors.txt (visar antal rader med ERRORS)
+	- wc -l reports/errors.txt (visar antal rader med ERROR)
