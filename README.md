@@ -27,7 +27,7 @@ The report is saved in reports/demo-errors.txt
 
 	- cat logs/database.log (visar hela filen databas.log)
 
-	- bash scripts/analyze-log.sh (startar skriptet analyze-log.sh)
+	- bash scripts/analyze-log.sh (startar och kör skriptet analyze-log.sh)
 
 	- cat reports/errors.txt (visar rader som innehåller ERROR i mappen reports)
 
