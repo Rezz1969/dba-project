@@ -49,3 +49,20 @@ The report is saved in reports/demo-errors.txt
 
 	- cat config/database.conf
           Här ser vi statusen på samtliga rader att de är oförädrade och endast backup_enabled har ändrat status.
+
+## L3_Övningsuppgift
+
+	- Playbook som använts heter Uppgift 3 (ansible/playbook.yml)
+
+	- Playbooken körs genom: 
+          ansible-playbook -i ansible/inventory.yml ansible/playbook.yml 
+
+	- genom ändringen på raden för max_connections, ändras talet från 100 till 150. Resterande rader förblir oförändrade.
+	
+	- Med hjälp av följande syntax kan man se om det finns några syntax-error i skriptet: 
+ 
+          ansible-playbook -i ansibleansible-playbook -i ansible/inventory.yml ansible/playbook.yml --syntax --check 
+
+	- Med hjälp av följande syntax kan man se hur många och vilka ändringar som kommer att genomföras när skriptet körs: 
+
+          ansible-playbook -i ansible/inventory.yml ansible/playbook.yml --check --diff
