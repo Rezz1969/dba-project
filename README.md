@@ -36,16 +36,16 @@ The report is saved in reports/demo-errors.txt
 ## L2_Övningsuppgift
 
 	- cat backups/database-before.conf
-	  Här ser vi statusen på raderna innan ändringen. Just nu är: backup_enabled=FALSE
+          Här ser vi statusen på raderna innan ändringen. Just nu är: backup_enabled=FALSE
 
 	- nano scripts/configure.sh
           Här ligger vårt skript för ändringen av statusen på backup_enabled
 
 	- bash scripts/configure.sh
-	  Här kör vi skriptet. Raden där status på backup_enabled från FALSE till TRUE genomförs.
+          Här kör vi skriptet. Raden där status på backup_enabled från FALSE till TRUE genomförs.
 
 	- grep '^backup_enabled=' config/database.conf 
           Här visas ändringen.	
 
 	- cat config/database.conf
-	  Här ser vi statusen på samtliga rader att de är oförädrade och endast backup_enabled har ändrat status.
+          Här ser vi statusen på samtliga rader att de är oförädrade och endast backup_enabled har ändrat status.
