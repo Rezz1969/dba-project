@@ -1,0 +1,10 @@
+#!/urs/bin/env bash
+
+config="config/database.conf"
+
+mkdir -p backups || exit 1
+
+sed -i.bak 's/^backup_enabled=.*/backup_enabled=TRUE/' "$config" || exit 1
+mv "$config.bak" backups/database-before.conf || exit 1
+
+grep '^backup_enabled=' "$config"
